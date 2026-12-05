@@ -1,0 +1,55 @@
+@import "tailwindcss";
+
+:root {
+  --astrophi-canvas: #fcfaf6;
+  --astrophi-surface: #ffffff;
+  --astrophi-surface-sand: #faf7f2;
+  --astrophi-ink: #12141a;
+  --astrophi-border: rgba(18, 20, 26, 0.11);
+  --astrophi-violet: #6c4dff;
+  --astrophi-violet-soft: #ece8ff;
+  --astrophi-lavender: #ddd6ff;
+  --astrophi-sky: #bfe6ff;
+  --astrophi-lime: #c4f968;
+  --astrophi-coral: #ff8a75;
+  --astrophi-magenta: #e052b8;
+  --astrophi-base-blue: #0052ff;
+}
+
+@theme {
+  --font-serif: "Fraunces", Georgia, Cambria, serif;
+  --font-display: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    color: var(--astrophi-ink);
+    background-color: var(--astrophi-canvas);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: var(--font-display);
+  }
+
+  .font-serif {
+    font-family: var(--font-serif);
+  }
+
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

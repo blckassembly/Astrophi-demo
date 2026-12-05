@@ -1,0 +1,6 @@
+{
+  "name": "Astrophi — Wholesale Funding & Tokenized Stocks on Base",
+  "description": "Wholesale trade funding workspace where paid orders trigger webhook funding cases, automated pre-assessment, partner approval, instant supplier payouts, and active treasury balances held in tokenized stocks on Base.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
