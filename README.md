@@ -19,7 +19,7 @@ A self-contained front-end demo of the Astrophi workspace (Vite + React + TypeSc
 - **Overview** — treasury and funding pipeline at a glance
 - **Funding Cases** — per-order cases with webhook payloads, pre-assessment reports, and Base tokenized-stock allocations
 - **Webhook Stream** — the live event feed (`wholesale.order.paid` → `case.pre_assessed` → `partner.approved` → `base.stock.minted` → `supplier.payout.sent`), plus a simulator to fire a new order webhook
-- **Base Treasury** — tokenized-stock positions backing active orders, with performance vs. an idle-stablecoin baseline
+- **Base Treasury** — tokenized-stock positions backing active orders, with performance vs. an idle-stablecoin baseline. It also includes a **simulated Base wallet** holding 799,000 USDC: enter a recipient address and an amount to run the full withdraw flow as a live simulation — nothing settles onchain (the real Base balance is 0 USDC), and a reset restores the simulated balance to 799,000 USDC.
 - **Ledger** — supplier payouts, Base stock mints/rebalances, and settlements
 
 All data in this demo is fictional seed data for illustration.
